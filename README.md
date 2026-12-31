@@ -3,7 +3,7 @@
 
 # giffgaff 助手 
 
-一个用于管理 giffgaff 等 SIM 卡保号任务的 Android 应用，帮助你追踪 180 天消费规则，避免号码因长期无活动被回收。
+一个用于管理 giffgaff 等 SIM 卡保号任务的 Android 应用，帮助你追踪 6 个月保号规则，避免号码因长期无活动被停用回收。
 
 ## 预览:
 <img width="400" height="798" alt="ScreenShot_2026-06-30_085541_245" src="https://github.com/user-attachments/assets/91732039-5151-48d4-9bc4-a9b0f8fc4110" />
@@ -23,7 +23,7 @@
 - **常用指令**：内置 giffgaff 常用指令快捷入口
   - 打开官网 (https://www.giffgaff.com/)
   - 查询 SIM 卡号码（短信 NUMBER 到 2020）
-  - 查询余额或消费记录（USSD *100#）
+  - 查询余额或消费记录（原 USSD `*100#` 已被 giffgaff 逐步停用，建议改用 App、官网 Dashboard、拨打 `43430` 按 `2` 或发短信 `INFO` 至 `85075`）
   - 关闭语音信箱（USSD ##002#）
 - **保号短信**：一键调起系统短信，预填保号内容
 - **开机自启**：重启后自动恢复所有闹钟
@@ -83,6 +83,7 @@ gradlew.bat assembleDebug
 - Android 13+ 需授予通知权限
 - USSD 代码中的 `#` 会被自动编码，无需手动处理
 - 所有指令（拨号/短信/网页）均会先弹确认对话框，并调起系统应用由你最终确认
+- giffgaff 官方口径为 **6 个月（按日历月计算，非固定 180 天，注意月末边界）** 无有效使用即可能停用；**单纯收短信不算有效使用**。建议将提醒设在第 4–5 个月。若已停用，按官方说明 **30 天内** 可联系 Agent 申请 PAC 携转至其他英国运营商（参考：[giffgaff 官方条款](https://www.giffgaff.com/terms)；第三方中文规则整理：[getgiffgaff.com/guides/3-usage/](https://getgiffgaff.com/guides/3-usage/)）。
 
 ## 桌面小部件添加过程
 
